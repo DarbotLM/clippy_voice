@@ -37,9 +37,7 @@ The process is entirely local:
 ### Installation
 
 1. Download the latest release from the [releases page](https://github.com/dayour/clippy_voice/releases)
-   - **macOS**: Also available via [Homebrew cask](https://formulae.brew.sh/cask/handy): `brew install --cask handy`
-   - **Windows**: Also available via [winget](https://github.com/microsoft/winget-pkgs): `winget install cjpais.Handy` \
-     **Note:** The Homebrew cask and winget package are not maintained by the clippy_voice developers.
+   - **Note:** The upstream Homebrew cask (`brew install --cask handy`) and winget package (`winget install cjpais.Handy`) install the original Handy project, not clippy_voice.
 2. Install the application
 3. Launch clippy_voice and grant necessary system permissions (microphone, accessibility)
 4. Configure your preferred keyboard shortcuts in Settings
@@ -313,7 +311,7 @@ If you're behind a proxy, firewall, or in a restricted network environment where
    - **macOS**: `Cmd+Shift+D` to open debug menu
    - **Windows/Linux**: `Ctrl+Shift+D` to open debug menu
 
-The typical paths are:
+The typical paths are (using the app identifier `com.pais.handy` inherited from the upstream project):
 
 - **macOS**: `~/Library/Application Support/com.pais.handy/`
 - **Windows**: `C:\Users\{username}\AppData\Roaming\com.pais.handy\`

@@ -231,4 +231,5 @@ Workflows live in `.github/workflows/`. Key ones:
   - macOS: `~/Library/Application Support/com.pais.handy/`
   - Windows: `%APPDATA%\com.pais.handy\`
   - Linux: `~/.config/com.pais.handy/`
+  - **Note:** These paths use the `identifier` from `src-tauri/tauri.conf.json` (`"com.pais.handy"`), which was inherited from the upstream Handy project and has not yet been changed in this fork.
 - **Log files**: In the app data directory under `logs/`
